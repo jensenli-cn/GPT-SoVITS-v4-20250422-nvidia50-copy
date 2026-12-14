@@ -1,0 +1,36 @@
+# Local Python runtimes and generated environments
+/Python310/
+/runtime/
+**/__pycache__/
+*.py[cod]
+
+# Downloaded models, checkpoints, and user-trained weights
+/GPT_SoVITS/pretrained_models/
+/GPT_weights_v2Pro/
+/SoVITS_weights_v4/
+/tools/asr/models/
+/tools/uvr5/uvr5_weights/
+/tools/denoise-model/
+/tools/AP_BWE_main/models/
+/tools/AP_BWE_main/datasets1/
+
+# Runtime output, caches, and logs
+/logs/
+/output/
+/TEMP/
+
+# Archives and model binaries
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.safetensors
+
+# Python/editor artifacts
+/.claude/
